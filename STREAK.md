@@ -126,3 +126,4 @@ Log harian otomatis. Tiap baris = satu hari aktif.
 - **2026-12-10** (12:19) — "First, solve the problem. Then, write the code." — *John Johnson*
 - **2026-12-11** (12:59) — "First, solve the problem. Then, write the code." — *John Johnson*
 - **2026-12-12** (13:08) — "First, solve the problem. Then, write the code." — *John Johnson*
+- **2026-12-13** (10:59) — "Make it work, make it right, make it fast." — *Kent Beck*
